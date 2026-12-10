@@ -91,6 +91,29 @@ nav.links a:hover::after,
 nav.links a.is-active::after{ transform: scaleX(1); }
 .nav-toggle{ display:none; background:none; border:1px solid currentColor; color:inherit; font-family:var(--mono); font-size:0.7rem; padding:0.4rem 0.7rem; letter-spacing:0.08em; cursor:pointer; }
 
+/* Selector de idioma: discreto, arriba a la derecha */
+.lang-switch{
+  position:absolute; top:0.3rem; right: clamp(1.2rem, 4vw, 3rem); z-index: 2;
+  display:flex; gap:0.55rem;
+  font-family: var(--mono); font-size:0.6rem; letter-spacing:0.1em;
+}
+.lang-switch button{
+  background:none; border:0; padding:0.1rem 0; margin:0; color:inherit; font:inherit; letter-spacing:inherit;
+  opacity:0.45; cursor:pointer; border-bottom:1px solid transparent; transition: opacity .2s ease;
+}
+.lang-switch button:hover,
+.lang-switch button:focus-visible{ opacity:0.9; }
+.lang-switch button.is-active{ opacity:1; border-bottom-color: currentColor; cursor:default; }
+.lang-note{
+  position:absolute; top:1.7rem; right: clamp(1.2rem, 4vw, 3rem); z-index: 3;
+  max-width: min(22rem, calc(100vw - 2.4rem));
+  background:#fff; color: var(--ink); border:1px solid var(--wire);
+  padding:0.65rem 0.85rem; font-family: var(--mono); font-size:0.7rem; line-height:1.5; letter-spacing:0.02em;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  opacity:0; transform: translateY(-4px); pointer-events:none; transition: opacity .25s ease, transform .25s ease;
+}
+.lang-note.show{ opacity:1; transform:none; pointer-events:auto; cursor:pointer; }
+
 @media (max-width: 1120px){
   nav.links{
     position: fixed; inset: 0; background: #fff; color: var(--ink);
@@ -100,6 +123,8 @@ nav.links a.is-active::after{ transform: scaleX(1); }
   }
   nav.links.open{ transform: translateY(0); }
   .nav-toggle{ display:inline-block; }
+  .lang-switch{ position:static; font-size:0.66rem; gap:0.6rem; }
+  .lang-note{ top:3.6rem; }
 }
 
 /* ============ HERO ============ */
