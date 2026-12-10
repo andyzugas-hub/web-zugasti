@@ -3,7 +3,7 @@
    navegador (localStorage) y se mantiene al pasar de una página a otra. */
 const I18N = window.ZUGASTI_I18N || {};
 const LANG_KEY = 'zugasti-lang';
-const EU_MSG = 'Euskerazko web orria garapen protzesuan dago. Eskerrikasko';
+const EU_MSG = 'Euskerazko web orria garapen prozesuan dago. Eskerrik asko';
 let lang = 'es';
 try { lang = localStorage.getItem(LANG_KEY) || 'es'; } catch (e) { /* sin localStorage */ }
 if (!['es', 'en', 'fr'].includes(lang)) lang = 'es';
