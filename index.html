@@ -60,6 +60,7 @@
   .hero-grid{ display:grid; grid-template-columns: minmax(0,1fr) minmax(0,1.1fr); column-gap: clamp(2rem,5vw,4.5rem); align-items:start; }
   .hero-grid > .hero-eyebrow{ grid-column: 1 / -1; flex-wrap: wrap; row-gap: 0.3rem; }
   .hero-eyebrow .roles{ font-style: italic; }
+  .hero-eyebrow::before{ display: none; }
   .hero-photo{ margin:0; width:100%; max-width: 440px; justify-self: center; position:relative; margin-top: 0.3rem; }
   .hero-grid .tagline.poem{ margin-top: 0; }
   .hero-photo img{ display:block; width:100%; height:auto; box-shadow: 0 10px 34px rgba(0,0,0,0.10); }
