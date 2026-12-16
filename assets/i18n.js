@@ -1794,5 +1794,9 @@ window.ZUGASTI_I18N = {
  "Idioma": {
   "en": "Language",
   "fr": "Langue"
+ },
+ "(Página web en construcción)": {
+  "en": "(Website under construction)",
+  "fr": "(Site web en construction)"
  }
 };
