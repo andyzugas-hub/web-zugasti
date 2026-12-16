@@ -887,9 +887,9 @@ window.ZUGASTI_I18N = {
   "en": "The Foundation is based in José Zugasti's Taller, a space that is the heart of the conservation, study and dissemination of his work.",
   "fr": "Le siège de la Fondation se trouve dans le Taller de José Zugasti, un espace qui constitue le cœur de la conservation, de l'étude et de la diffusion de son œuvre."
  },
- "José Zugasti · Escultor": {
-  "en": "José Zugasti · Sculptor",
-  "fr": "José Zugasti · Sculpteur"
+ "José Zugasti · Artista multidisciplinar": {
+  "en": "José Zugasti · Multidisciplinary artist",
+  "fr": "José Zugasti · Artiste pluridisciplinaire"
  },
  "Artista multidisciplinar": {
   "en": "Multidisciplinary artist",
