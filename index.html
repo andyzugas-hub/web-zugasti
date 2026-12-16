@@ -58,7 +58,8 @@
   .hero .tagline.poem p{ margin: 0 0 0.9rem; }
   .hero .tagline.poem footer{ font-style: normal; margin-top: 1rem; }
   .hero-grid{ display:grid; grid-template-columns: minmax(0,1fr) minmax(0,1.1fr); column-gap: clamp(2rem,5vw,4.5rem); align-items:start; }
-  .hero-grid > .hero-eyebrow{ grid-column: 1 / -1; }
+  .hero-grid > .hero-eyebrow{ grid-column: 1 / -1; flex-wrap: wrap; row-gap: 0.3rem; }
+  .hero-eyebrow .roles{ font-family: var(--display); font-style: italic; font-weight: 400; font-size: 1.12rem; letter-spacing: 0.01em; text-transform: none; color: var(--ink); opacity: 0.85; }
   .hero-photo{ margin:0; width:100%; max-width: 440px; justify-self: center; position:relative; margin-top: 0.3rem; }
   .hero-grid .tagline.poem{ margin-top: 0; }
   .hero-photo img{ display:block; width:100%; height:auto; box-shadow: 0 10px 34px rgba(0,0,0,0.10); }
@@ -93,7 +94,7 @@
   <img class="hero-visual" src="assets/img/portada.jpg" alt="Obra de José Zugasti" loading="eager" decoding="async">
   <div class="wrap hero-copy hero-grid">
     <h1 class="sr-only">José Zugasti</h1>
-    <div class="eyebrow hero-eyebrow">Artista multidisciplinar</div>
+    <div class="eyebrow hero-eyebrow">Artista multidisciplinar <span class="roles">— escultor · pintor · videocreación</span></div>
    <div>
     <blockquote class="tagline poem">
       <p>“Me preocupa especialmente la falta de sentido, yo no llegué al Arte para crear envases….</p>
