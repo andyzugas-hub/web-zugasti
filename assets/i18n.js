@@ -191,7 +191,7 @@ window.ZUGASTI_I18N = {
  "Trabajando en El hombre de la bicicleta en su taller, 1986. Foto: Juantxo Egaña": {
   "en": "Working on El hombre de la bicicleta in his studio, 1986. Photo: Juantxo Egaña",
   "fr": "Travaillant sur El hombre de la bicicleta dans son atelier, 1986. Photo : Juantxo Egaña",
-  "eu": "Bizikletako gizona bere tailerrean, 1986. Argazkia: Juantxo Egaña"
+  "eu": "Bizikletako gizona bere tailerrean, 1986. Urtea. Argazkia: Juantxo Egaña"
  },
  "Dibujo a carboncillo": {
   "en": "Charcoal drawing",
@@ -371,12 +371,12 @@ window.ZUGASTI_I18N = {
  "1985Galerie Manú · Colonia, Alemania · 15 noviembre - 19 diciembre": {
   "en": "<span class=\"y\">1985</span><span class=\"p\"><b>Galerie Manú</b> · Colonia, Alemania · 15 November - 19 December</span>",
   "fr": "<span class=\"y\">1985</span><span class=\"p\"><b>Galerie Manú</b> · Colonia, Alemania · 15 novembre - 19 décembre</span>",
-  "eu": "<span class=\"y\">1985</span><span class=\"p\"><b>Manú Galeria</b> · Kolonia, Alemania · azaroak 15 - abenduak 19</span>"
+  "eu": "<span class=\"y\">1985</span><span class=\"p\"><b>Manú Galeria</b>· Kolonia, Alemania · azaroak 15 - abenduak 19</span>"
  },
  "1986Escuela de Nobles y Bellas Artes de San Eloy · Salamanca · 15 - 29 noviembre": {
   "en": "<span class=\"y\">1986</span><span class=\"p\"><b>Escuela de Nobles y Bellas Artes de San Eloy</b> · Salamanca · 15 - 29 November</span>",
   "fr": "<span class=\"y\">1986</span><span class=\"p\"><b>Escuela de Nobles y Bellas Artes de San Eloy</b> · Salamanca · 15 - 29 novembre</span>",
-  "eu": "<span class=\"y\">1986</span><span class=\"p\"><b>San Eloy Noble eta Arte Ederren Eskola</b> · Salamanca · azaroak 15-29</span>"
+  "eu": "<span class=\"y\">1986</span><span class=\"p\"><b>· San Eloy Noble eta Arte Ederren Eskola</b> · Salamanca · azaroak 15-29</span>"
  },
  "1987«José Zugasti : 1984-1987», Museo San Telmo · Donostia-San Sebastián · 25 septiembre - 11 octubre": {
   "en": "<span class=\"y\">1987</span><span class=\"p\"><b>«José Zugasti : 1984-1987»</b>, Museo San Telmo · Donostia-San Sebastián · 25 September - 11 October</span>",
@@ -396,12 +396,12 @@ window.ZUGASTI_I18N = {
  "1993Udal Kultur Aretoa, Sala Municipal de Cultura · Eibar · 5 - 17 febrero": {
   "en": "<span class=\"y\">1993</span><span class=\"p\"><b>Udal Kultur Aretoa</b>, Sala Municipal de Cultura · Eibar · 5 - 17 February</span>",
   "fr": "<span class=\"y\">1993</span><span class=\"p\"><b>Udal Kultur Aretoa</b>, Sala Municipal de Cultura · Eibar · 5 - 17 février</span>",
-  "eu": "<span class=\"y\">1993</span><span class=\"p\"><b>Udal Kultur Aretoa</b> · Eibar · otsailak 5-17</span>"
+  "eu": "<span class=\"y\">1993</span><span class=\"p\"><b>Udal Kultur Aretoa</b>, · Eibar · otsailak 5-17</span>"
  },
  "1993Museo San Telmo · Donostia-San Sebastián · 1 octubre - 14 noviembre": {
   "en": "<span class=\"y\">1993</span><span class=\"p\"><b>Museo San Telmo</b> · Donostia-San Sebastián · 1 October - 14 November</span>",
   "fr": "<span class=\"y\">1993</span><span class=\"p\"><b>Museo San Telmo</b> · Donostia-San Sebastián · 1 octobre - 14 novembre</span>",
-  "eu": "<span class=\"y\">1993</span><span class=\"p\"><b>San Telmo Museoa</b> · Donostia-San Sebastián · urriak 1 - azaroak 14</span>"
+  "eu": "<span class=\"y\">1993</span><span class=\"p\"><b>San Telmo Museoa</b>· Donostia-San Sebastián · urriak 1 - azaroak 14</span>"
  },
  "1993Galería Olaetxea · Donostia-San Sebastián · noviembre": {
   "en": "<span class=\"y\">1993</span><span class=\"p\"><b>Galería Olaetxea</b> · Donostia-San Sebastián · November</span>",
@@ -416,7 +416,7 @@ window.ZUGASTI_I18N = {
  "1994«Procesos de trabajo = Lan egiteko prozesuak», Sala Rekalde · Bilbao · 5 - 24 abril": {
   "en": "<span class=\"y\">1994</span><span class=\"p\"><b>«Procesos de trabajo = Lan egiteko prozesuak»</b>, Sala Rekalde · Bilbao · 5 - 24 April</span>",
   "fr": "<span class=\"y\">1994</span><span class=\"p\"><b>«Procesos de trabajo = Lan egiteko prozesuak»</b>, Sala Rekalde · Bilbao · 5 - 24 avril</span>",
-  "eu": "<span class=\"y\">1994</span><span class=\"p\"><b>«Lan egiteko prozesuak»</b>, Rekalde Aretoa · Bilbao · apirilak 5-24</span>"
+  "eu": "<span class=\"y\">1994</span><span class=\"p\"><b>« Lan egiteko prozesuak»</b>, Rekalde Aretoa· Bilbao · apirilak 5-24</span>"
  },
  "1995Galería Olaetxea · Donostia-San Sebastián · 11 agosto - 18 septiembre": {
   "en": "<span class=\"y\">1995</span><span class=\"p\"><b>Galería Olaetxea</b> · Donostia-San Sebastián · 11 August - 18 September</span>",
@@ -431,7 +431,7 @@ window.ZUGASTI_I18N = {
  "1999«Ni pies ni cabeza», Sala de Cultura Carlos III · Pamplona/Iruña · 15 enero - 6 febrero": {
   "en": "<span class=\"y\">1999</span><span class=\"p\"><b>«Ni pies ni cabeza»</b>, Sala de Cultura Carlos III · Pamplona/Iruña · 15 January - 6 February</span>",
   "fr": "<span class=\"y\">1999</span><span class=\"p\"><b>«Ni pies ni cabeza»</b>, Sala de Cultura Carlos III · Pamplona/Iruña · 15 janvier - 6 février</span>",
-  "eu": "<span class=\"y\">1999</span><span class=\"p\"><b>«Ni pies ni cabeza»</b>, Carlos III Kultur Aretoa · Pamplona/Iruña · urtarrilak 15 - otsailak 6</span>"
+  "eu": "<span class=\"y\">1999</span><span class=\"p\"><b>«Ni pies ni cabeza»</b>, III Carlos III Kultur Aretoa · Pamplona/Iruña · urtarrilak 15 - otsailak 6</span>"
  },
  "1999Galería Vanguardia · Bilbao · 16 septiembre - 16 octubre": {
   "en": "<span class=\"y\">1999</span><span class=\"p\"><b>Galería Vanguardia</b> · Bilbao · 16 September - 16 October</span>",
@@ -461,12 +461,12 @@ window.ZUGASTI_I18N = {
  "2012«Fruto terrenal», Galería Vanguardia · Bilbao · 8 marzo - 4 mayo": {
   "en": "<span class=\"y\">2012</span><span class=\"p\"><b>«Fruto terrenal»</b>, Galería Vanguardia · Bilbao · 8 March - 4 May</span>",
   "fr": "<span class=\"y\">2012</span><span class=\"p\"><b>«Fruto terrenal»</b>, Galería Vanguardia · Bilbao · 8 mars - 4 mai</span>",
-  "eu": "<span class=\"y\">2012</span><span class=\"p\"><b>«Lurreko fruitua»</b>, Vanguardia Galeria · Bilbo · martxoak 8 - maiatzak 4</span>"
+  "eu": "<span class=\"y\">2012</span><span class=\"p\"><b>« Lurreko fruitua»</b>, Vanguardia Galeria · Bilbo · martxoak 8 - maiatzak 4</span>"
  },
  "2016«Biharra (arimakoa / del alma)», Sala Portalea · Eibar · 23 septiembre - 16 octubre": {
   "en": "<span class=\"y\">2016</span><span class=\"p\"><b>«Biharra (arimakoa / del alma)»</b>, Sala Portalea · Eibar · 23 September - 16 October</span>",
   "fr": "<span class=\"y\">2016</span><span class=\"p\"><b>«Biharra (arimakoa / del alma)»</b>, Sala Portalea · Eibar · 23 septembre - 16 octobre</span>",
-  "eu": "<span class=\"y\">2016</span><span class=\"p\"><b>«Biharra (arimakoa / del alma)»</b>, Portalea Aretoa · Eibar · irailak 23 - urriak 16</span>"
+  "eu": "<span class=\"y\">2016</span><span class=\"p\"><b>«Biharra (arimakoa / del alma)»</b>, Portalea Aretoa· Eibar · irailak 23 - urriak 16</span>"
  },
  "2016-17«Naufragio», Galería Vanguardia · Bilbao · 2 diciembre 2016 - 27 enero 2017": {
   "en": "<span class=\"y\">2016-17</span><span class=\"p\"><b>«Naufragio»</b>, Galería Vanguardia · Bilbao · 2 December 2016 - 27 January 2017</span>",
@@ -526,7 +526,7 @@ window.ZUGASTI_I18N = {
  "1979IV Bienal de Pintura, Caja de Ahorros Municipal de Bilbao · 31 octubre - 22 noviembre": {
   "en": "<span class=\"y\">1979</span><span class=\"p\"><b>IV Bienal de Pintura</b>, Caja de Ahorros Municipal de Bilbao · 31 October - 22 November</span>",
   "fr": "<span class=\"y\">1979</span><span class=\"p\"><b>IV Bienal de Pintura</b>, Caja de Ahorros Municipal de Bilbao · 31 octobre - 22 novembre</span>",
-  "eu": "<span class=\"y\">1979</span><span class=\"p\"><b>Pintura IV Biurtekoa</b>, Bilboko Udal Aurrezki Kutxa · urriak 31 - azaroak 22</span>"
+  "eu": "<span class=\"y\">1979</span><span class=\"p\"><b>Pintura IV Biurtekoa</b>, Bilboko Udal Aurrezki Kutxa· urriak 31 - azaroak 22</span>"
  },
  "1980IV Bienal de Pintura y Escultura, Museo de Bellas Artes de Álava · Vitoria-Gasteiz · 1 julio - 10 agosto": {
   "en": "<span class=\"y\">1980</span><span class=\"p\"><b>IV Bienal de Pintura y Escultura</b>, Museo de Bellas Artes de Álava · Vitoria-Gasteiz · 1 July - 10 August</span>",
@@ -596,7 +596,7 @@ window.ZUGASTI_I18N = {
  "1984Colectiva, Galería Nuevo Espacio · Madrid": {
   "en": "<span class=\"y\">1984</span><span class=\"p\"><b>Group show</b>, Galería Nuevo Espacio · Madrid</span>",
   "fr": "<span class=\"y\">1984</span><span class=\"p\"><b>Exposition collective</b>, Galería Nuevo Espacio · Madrid</span>",
-  "eu": "<span class=\"y\">1984</span><span class=\"p\"><b>Talde-erakusketa</b>, Nuevo Espacio Galeria · Madrid</span>"
+  "eu": "<span class=\"y\">1984</span><span class=\"p\"><b>Talde-erakusketa</b>, Nuevo Espacio Galeria· Madrid</span>"
  },
  "1985I Bienal Donostia-San Sebastián de Pintura, Museo San Telmo · enero": {
   "en": "<span class=\"y\">1985</span><span class=\"p\"><b>I Bienal Donostia-San Sebastián de Pintura</b>, Museo San Telmo · January</span>",
@@ -631,7 +631,7 @@ window.ZUGASTI_I18N = {
  "1987V Muestra de Escultura de Euskadi, Colegio Inmaculada Ikastetxea · Tolosa · 24 octubre - 8 noviembre": {
   "en": "<span class=\"y\">1987</span><span class=\"p\"><b>V Muestra de Escultura de Euskadi</b>, Colegio Inmaculada Ikastetxea · Tolosa · 24 October - 8 November</span>",
   "fr": "<span class=\"y\">1987</span><span class=\"p\"><b>V Muestra de Escultura de Euskadi</b>, Colegio Inmaculada Ikastetxea · Tolosa · 24 octobre - 8 novembre</span>",
-  "eu": "<span class=\"y\">1987</span><span class=\"p\"><b>Euskadiko V. Eskultura Erakusketa</b>, Colegio Inmaculada Ikastetxea · Tolosa · urriak 24 - azaroak 8</span>"
+  "eu": "<span class=\"y\">1987</span><span class=\"p\"><b>Euskadiko V. Eskultura Erakusketa</b> , Colegio Inmaculada Ikastetxea · Tolosa · urriak 24 - azaroak 8</span>"
  },
  "1990ARCO'90, Ifema, con Galería Vanguardia · Madrid · 8 - 13 febrero": {
   "en": "<span class=\"y\">1990</span><span class=\"p\"><b>ARCO'90</b>, Ifema, with Galería Vanguardia · Madrid · 8 - 13 February</span>",
@@ -646,7 +646,7 @@ window.ZUGASTI_I18N = {
  "1990Batera, Bilbao Bizkaia Kutxa · Bilbao · 18 abril - 9 mayo": {
   "en": "<span class=\"y\">1990</span><span class=\"p\"><b>Batera</b>, Bilbao Bizkaia Kutxa · Bilbao · 18 April - 9 May</span>",
   "fr": "<span class=\"y\">1990</span><span class=\"p\"><b>Batera</b>, Bilbao Bizkaia Kutxa · Bilbao · 18 avril - 9 mai</span>",
-  "eu": "<span class=\"y\">1990</span><span class=\"p\"><b>Batera</b>, Bilbao Bizkaia Kutxa · Bilbo · apirilak 18 - maiatzak 9</span>"
+  "eu": "<span class=\"y\">1990</span><span class=\"p\"><b>Batera</b>, Bilbao Bizkaia Kutxa · Bilbo· apirilak 18 - maiatzak 9</span>"
  },
  "1991Arte ochenta, Museo San Telmo · Donostia-San Sebastián · 10 mayo - 30 junio": {
   "en": "<span class=\"y\">1991</span><span class=\"p\"><b>Arte ochenta</b>, Museo San Telmo · Donostia-San Sebastián · 10 May - 30 June</span>",
@@ -661,12 +661,12 @@ window.ZUGASTI_I18N = {
  "1992Colectiva, Galería Izane · Eibar": {
   "en": "<span class=\"y\">1992</span><span class=\"p\"><b>Group show</b>, Galería Izane · Eibar</span>",
   "fr": "<span class=\"y\">1992</span><span class=\"p\"><b>Exposition collective</b>, Galería Izane · Eibar</span>",
-  "eu": "<span class=\"y\">1992</span><span class=\"p\"><b>Talde-erakusketa</b>, Izane Galeria · Eibar</span>"
+  "eu": "<span class=\"y\">1992</span><span class=\"p\"><b>Talde-erakusketa</b>, Izane Galeria· Eibar</span>"
  },
  "1992Vitoria-Arte-Gasteiz, Sala San Prudencio · Vitoria-Gasteiz · 17 noviembre - 6 diciembre": {
   "en": "<span class=\"y\">1992</span><span class=\"p\"><b>Vitoria-Arte-Gasteiz</b>, Sala San Prudencio · Vitoria-Gasteiz · 17 November - 6 December</span>",
   "fr": "<span class=\"y\">1992</span><span class=\"p\"><b>Vitoria-Arte-Gasteiz</b>, Sala San Prudencio · Vitoria-Gasteiz · 17 novembre - 6 décembre</span>",
-  "eu": "<span class=\"y\">1992</span><span class=\"p\"><b>Vitoria-Arte-Gasteiz</b>, San Prudencio Aretoa · Vitoria-Gasteiz · azaroak 17 - abenduak 6</span>"
+  "eu": "<span class=\"y\">1992</span><span class=\"p\"><b>Vitoria-Arte-Gasteiz</b>, San Prudencio Aretoa· Vitoria-Gasteiz · azaroak 17 - abenduak 6</span>"
  },
  "1993Remigio Mendiburu'93, Muestra Bienal de Escultura Contemporánea, Plaza de Gipuzkoa · Hondarribia · 27 marzo - 16 mayo": {
   "en": "<span class=\"y\">1993</span><span class=\"p\"><b>Remigio Mendiburu'93</b>, Muestra Bienal de Escultura Contemporánea, Plaza de Gipuzkoa · Hondarribia · 27 March - 16 May</span>",
@@ -696,7 +696,7 @@ window.ZUGASTI_I18N = {
  "1996Eibartikan, Sala Portalea · Eibar · 28 septiembre - 25 octubre": {
   "en": "<span class=\"y\">1996</span><span class=\"p\"><b>Eibartikan</b>, Sala Portalea · Eibar · 28 September - 25 October</span>",
   "fr": "<span class=\"y\">1996</span><span class=\"p\"><b>Eibartikan</b>, Sala Portalea · Eibar · 28 septembre - 25 octobre</span>",
-  "eu": "<span class=\"y\">1996</span><span class=\"p\"><b>Eibartikan</b>, Portalea Aretoa · Eibar · irailak 28 - urriak 25</span>"
+  "eu": "<span class=\"y\">1996</span><span class=\"p\"><b>Eibartikan</b>, Portalea Aretoa· Eibar · irailak 28 - urriak 25</span>"
  },
  "1996Estampa'96, Palacio de Velázquez, con Galería Olaetxea · Madrid · 1 - 10 noviembre": {
   "en": "<span class=\"y\">1996</span><span class=\"p\"><b>Estampa'96</b>, Palacio de Velázquez, with Galería Olaetxea · Madrid · 1 - 10 November</span>",
@@ -716,7 +716,7 @@ window.ZUGASTI_I18N = {
  "1997-98Curiosidades y tesoros del Museo San Telmo · Donostia-San Sebastián · 13 noviembre 1997 - 28 febrero 1998": {
   "en": "<span class=\"y\">1997-98</span><span class=\"p\"><b>Curiosidades y tesoros del Museo San Telmo</b> · Donostia-San Sebastián · 13 November 1997 - 28 February 1998</span>",
   "fr": "<span class=\"y\">1997-98</span><span class=\"p\"><b>Curiosidades y tesoros del Museo San Telmo</b> · Donostia-San Sebastián · 13 novembre 1997 - 28 février 1998</span>",
-  "eu": "<span class=\"y\">1997-98</span><span class=\"p\"><b>San Telmo Museoko bitxikeriak eta altxorrak</b> · Donostia-San Sebastián · 1997ko azaroak 13 - 1998ko otsailak 28</span>"
+  "eu": "<span class=\"y\">1997-98</span><span class=\"p\"><b>Museoko bitxikeriak eta altxorrak</b>· Donostia-San Sebastián · 1997ko azaroak 13 - 1998ko otsailak 28</span>"
  },
  "1998ARCO'98, Ifema, con Galería Vanguardia · Madrid · 12 - 17 febrero": {
   "en": "<span class=\"y\">1998</span><span class=\"p\"><b>ARCO'98</b>, Ifema, with Galería Vanguardia · Madrid · 12 - 17 February</span>",
@@ -726,7 +726,7 @@ window.ZUGASTI_I18N = {
  "1998Athletic Club 1898-1998 : arte en la catedral, Sala Rekalde · Bilbao · 12 mayo - 28 junio": {
   "en": "<span class=\"y\">1998</span><span class=\"p\"><b>Athletic Club 1898-1998 : arte en la catedral</b>, Sala Rekalde · Bilbao · 12 May - 28 June</span>",
   "fr": "<span class=\"y\">1998</span><span class=\"p\"><b>Athletic Club 1898-1998 : arte en la catedral</b>, Sala Rekalde · Bilbao · 12 mai - 28 juin</span>",
-  "eu": "<span class=\"y\">1998</span><span class=\"p\"><b>Athletic Club 1898-1998 : arte en la catedral</b>, Rekalde Aretoa · Bilbo · maiatzak 12 - ekainak 28</span>"
+  "eu": "<span class=\"y\">1998</span><span class=\"p\"><b>Athletic Club 1898-1998 : arte en la catedral</b>, Rekalde Aretoa· Bilbo · maiatzak 12 - ekainak 28</span>"
  },
  "1998Fundación Bancaixa : 25 anys del Premio de Pintura y Escultura · Valencia · 11 junio - 12 julio": {
   "en": "<span class=\"y\">1998</span><span class=\"p\"><b>Fundación Bancaixa : 25 anys del Premio de Pintura y Escultura</b> · Valencia · 11 June - 12 July</span>",
@@ -796,12 +796,12 @@ window.ZUGASTI_I18N = {
  "2001Gráfica 2001, V Muestra de Expresión Gráfica Contemporánea · San Juan de la Rambla, Tenerife · 15 septiembre - 3 noviembre": {
   "en": "<span class=\"y\">2001</span><span class=\"p\"><b>Gráfica 2001</b>, V Muestra de Expresión Gráfica Contemporánea · San Juan de la Rambla, Tenerife · 15 September - 3 November</span>",
   "fr": "<span class=\"y\">2001</span><span class=\"p\"><b>Gráfica 2001</b>, V Muestra de Expresión Gráfica Contemporánea · San Juan de la Rambla, Tenerife · 15 septembre - 3 novembre</span>",
-  "eu": "<span class=\"y\">2001</span><span class=\"p\"><b>Gráfica 2001</b>, Adierazpen Grafiko Garaikidearen V. Erakusketa · San Juan de la Rambla, Tenerife · irailak 15 - azaroak 3</span>"
+  "eu": "<span class=\"y\">2001</span><span class=\"p\"><b>Gráfica 2001</b>, Adierazpen Grafiko Garaikidearen V. Erakusketa· San Juan de la Rambla, Tenerife · irailak 15 - azaroak 3</span>"
  },
  "2001La escultura como obra seriada, Sala Portalea · Eibar · 19 octubre - 4 noviembre": {
   "en": "<span class=\"y\">2001</span><span class=\"p\"><b>La escultura como obra seriada</b>, Sala Portalea · Eibar · 19 October - 4 November</span>",
   "fr": "<span class=\"y\">2001</span><span class=\"p\"><b>La escultura como obra seriada</b>, Sala Portalea · Eibar · 19 octobre - 4 novembre</span>",
-  "eu": "<span class=\"y\">2001</span><span class=\"p\"><b>Eskultura lan seriatu gisa</b>, Portalea aretoa · Eibar · urriak 19 - azaroak 4</span>"
+  "eu": "<span class=\"y\">2001</span><span class=\"p\"><b>Eskultura lan seriatu gisa</b>, Portalea aretoa· Eibar · urriak 19 - azaroak 4</span>"
  },
  "2001Estampa'01, con Alfa Arte · Madrid · 7 - 11 noviembre": {
   "en": "<span class=\"y\">2001</span><span class=\"p\"><b>Estampa'01</b>, with Alfa Arte · Madrid · 7 - 11 November</span>",
@@ -821,7 +821,7 @@ window.ZUGASTI_I18N = {
  "2002Itinerario escultórico por Álava, Certamen de Escultura Fundación Caja Vital Kutxa, Sala Luis de Ajuria · Vitoria-Gasteiz · 8 - 23 julio": {
   "en": "<span class=\"y\">2002</span><span class=\"p\"><b>Itinerario escultórico por Álava</b>, Certamen de Escultura Fundación Caja Vital Kutxa, Sala Luis de Ajuria · Vitoria-Gasteiz · 8 - 23 July</span>",
   "fr": "<span class=\"y\">2002</span><span class=\"p\"><b>Itinerario escultórico por Álava</b>, Certamen de Escultura Fundación Caja Vital Kutxa, Sala Luis de Ajuria · Vitoria-Gasteiz · 8 - 23 juillet</span>",
-  "eu": "<span class=\"y\">2002</span><span class=\"p\"><b>Arabako ibilbide eskultorikoa</b>, Caja Vital Kutxa Fundazioaren Eskultura Lehiaketa, Luis de Ajuria Aretoa · Vitoria-Gasteiz · uztailak 8-23</span>"
+  "eu": "<span class=\"y\">2002</span><span class=\"p\"><b>Arabako ibilbide eskultorikoa</b>, Caja Vital Kutxa Fundazioaren Eskultura Lehiaketa, Luis de Ajuria Aretoa· Vitoria-Gasteiz · uztailak 8-23</span>"
  },
  "2003ARCO'03, Ifema, con Galería Vanguardia · Madrid · 13 - 18 febrero": {
   "en": "<span class=\"y\">2003</span><span class=\"p\"><b>ARCO'03</b>, Ifema, with Galería Vanguardia · Madrid · 13 - 18 February</span>",
@@ -861,17 +861,17 @@ window.ZUGASTI_I18N = {
  "2005El artista desnudo, Arteleku · Donostia-San Sebastián · 24 febrero - 23 marzo": {
   "en": "<span class=\"y\">2005</span><span class=\"p\"><b>El artista desnudo</b>, Arteleku · Donostia-San Sebastián · 24 February - 23 March</span>",
   "fr": "<span class=\"y\">2005</span><span class=\"p\"><b>El artista desnudo</b>, Arteleku · Donostia-San Sebastián · 24 février - 23 mars</span>",
-  "eu": "<span class=\"y\">2005</span><span class=\"p\"><b>Artista biluzia</b>, Arteleku · Donostia-San Sebastián · otsailak 24 - martxoak 23</span>"
+  "eu": "<span class=\"y\">2005</span><span class=\"p\"><b>Artista biluzia</b> , Arteleku · Donostia-San Sebastián · otsailak 24 - martxoak 23</span>"
  },
  "2005IV Concurso de Artes Plásticas, Colegio de Ingenieros de Caminos, Canales y Puertos del País Vasco · Bilbao · 16 - 31 mayo": {
   "en": "<span class=\"y\">2005</span><span class=\"p\"><b>IV Concurso de Artes Plásticas</b>, Colegio de Ingenieros de Caminos, Canales and Puertos del País Vasco · Bilbao · 16 - 31 May</span>",
   "fr": "<span class=\"y\">2005</span><span class=\"p\"><b>IV Concurso de Artes Plásticas</b>, Colegio de Ingenieros de Caminos, Canales et Puertos del País Vasco · Bilbao · 16 - 31 mai</span>",
-  "eu": "<span class=\"y\">2005</span><span class=\"p\"><b>Arte Plastikoen IV. Lehiaketa</b>, Euskal Herriko Bide, Ubide eta Portuetako Ingeniarien Elkargoa · Bilbo · maiatzak 16-31</span>"
+  "eu": "<span class=\"y\">2005</span><span class=\"p\"><b>Arte Plastikoen IV. Lehiaketa</b>, Euskal Herriko Bide, Ubide eta Portuetako Ingeniarien Elkargoa· Bilbo · maiatzak 16-31</span>"
  },
  "2005Ibilarte'05, Archivo Foral de Bizkaia · Bilbao · 23 mayo - 4 junio": {
   "en": "<span class=\"y\">2005</span><span class=\"p\"><b>Ibilarte'05</b>, Archivo Foral de Bizkaia · Bilbao · 23 May - 4 June</span>",
   "fr": "<span class=\"y\">2005</span><span class=\"p\"><b>Ibilarte'05</b>, Archivo Foral de Bizkaia · Bilbao · 23 mai - 4 juin</span>",
-  "eu": "<span class=\"y\">2005</span><span class=\"p\"><b>Bizkaiko Foru Agiritegia</b> · Bilbo · maiatzak 23 - ekainak 4</span>"
+  "eu": "<span class=\"y\">2005</span><span class=\"p\"><b>· Bizkaiko Foru Agiritegia</b> · Bilbo maiatzak 23 - ekainak 4</span>"
  },
  "2005Fundiarte : el arte en la fundición, Bilbao Exhibition Centre · 27 - 30 septiembre": {
   "en": "<span class=\"y\">2005</span><span class=\"p\"><b>Fundiarte : el arte en la fundición</b>, Bilbao Exhibition Centre · 27 - 30 September</span>",
@@ -896,12 +896,12 @@ window.ZUGASTI_I18N = {
  "2006Arte para un siglo : IV Tiempos de libertad, Sala Kubo, Kursaal · Donostia-San Sebastián · 14 noviembre - 12 diciembre": {
   "en": "<span class=\"y\">2006</span><span class=\"p\"><b>Arte para un siglo : IV Tiempos de libertad</b>, Sala Kubo, Kursaal · Donostia-San Sebastián · 14 November - 12 December</span>",
   "fr": "<span class=\"y\">2006</span><span class=\"p\"><b>Arte para un siglo : IV Tiempos de libertad</b>, Sala Kubo, Kursaal · Donostia-San Sebastián · 14 novembre - 12 décembre</span>",
-  "eu": "<span class=\"y\">2006</span><span class=\"p\"><b>Mende baterako artea: IV Askatasun denborak</b>, Kubo aretoa, Kursaal · Donostia-San Sebastián · azaroak 14 - abenduak 12</span>"
+  "eu": "<span class=\"y\">2006</span><span class=\"p\"><b>Mende baterako artea: IV Askatasun denborak</b>, Kubo aretoa, Kursaal· Donostia-San Sebastián · azaroak 14 - abenduak 12</span>"
  },
  "2007-08Adquisiciones 02/07, Museo de Bellas Artes de Bilbao · 10 diciembre 2007 - 10 febrero 2008": {
   "en": "<span class=\"y\">2007-08</span><span class=\"p\"><b>Adquisiciones 02/07</b>, Museo de Bellas Artes de Bilbao · 10 December 2007 - 10 February 2008</span>",
   "fr": "<span class=\"y\">2007-08</span><span class=\"p\"><b>Adquisiciones 02/07</b>, Museo de Bellas Artes de Bilbao · 10 décembre 2007 - 10 février 2008</span>",
-  "eu": "<span class=\"y\">2007-08</span><span class=\"p\"><b>Eskuraketak 02/07</b>, Bilboko Arte Ederren Museoa · 2007ko abenduak 10 - 2008ko otsailak 10</span>"
+  "eu": "<span class=\"y\">2007-08</span><span class=\"p\"><b>Eskuraketak 02/07</b>, Bilboko Arte Ederren Museoa· 2007ko abenduak 10 - 2008ko otsailak 10</span>"
  },
  "2009Ciria / Zugasti, Sala Kubo, Kursaal · Donostia-San Sebastián · 14 febrero - 19 abril": {
   "en": "<span class=\"y\">2009</span><span class=\"p\"><b>Ciria / Zugasti</b>, Sala Kubo, Kursaal · Donostia-San Sebastián · 14 February - 19 April</span>",
@@ -946,7 +946,7 @@ window.ZUGASTI_I18N = {
  "2014FIG Bilbao, Feria Internacional de Grabado, Palacio Euskalduna, con Galería Vanguardia · 20 - 23 noviembre": {
   "en": "<span class=\"y\">2014</span><span class=\"p\"><b>FIG Bilbao</b>, Feria Internacional de Grabado, Palacio Euskalduna, with Galería Vanguardia · 20 - 23 November</span>",
   "fr": "<span class=\"y\">2014</span><span class=\"p\"><b>FIG Bilbao</b>, Feria Internacional de Grabado, Palacio Euskalduna, avec Galería Vanguardia · 20 - 23 novembre</span>",
-  "eu": "<span class=\"y\">2014</span><span class=\"p\"><b>FIG Bilbao</b>, Nazioarteko Grabatu Azoka, Euskalduna Jauregia, Vanguardia Galeriarekin · azaroak 20-23</span>"
+  "eu": "<span class=\"y\">2014</span><span class=\"p\"><b>FIG Bilbao</b>, Nazioarteko Grabatu Azoka, Euskalduna Jauregia , Vanguardia Galeriarekin · azaroak 20-23</span>"
  },
  "2014-15Primitivo y contemporáneo, Okendo Kultur Etxea · Donostia-San Sebastián · 17 diciembre 2014 - 7 febrero 2015": {
   "en": "<span class=\"y\">2014-15</span><span class=\"p\"><b>Primitivo y contemporáneo</b>, Okendo Kultur Etxea · Donostia-San Sebastián · 17 December 2014 - 7 February 2015</span>",
@@ -956,7 +956,7 @@ window.ZUGASTI_I18N = {
  "2015Elecciones afectivas [expediente I/B], Museo de Arte e Historia de Durango · 5 febrero - 8 marzo": {
   "en": "<span class=\"y\">2015</span><span class=\"p\"><b>Elecciones afectivas [expediente I/B]</b>, Museo de Arte e Historia de Durango · 5 February - 8 March</span>",
   "fr": "<span class=\"y\">2015</span><span class=\"p\"><b>Elecciones afectivas [expediente I/B]</b>, Museo de Arte e Historia de Durango · 5 février - 8 mars</span>",
-  "eu": "<span class=\"y\">2015</span><span class=\"p\"><b>Ikasgai afektiboak</b> [I/B espedientea], Durangoko Arte eta Historia Museoa · otsailak 5 - martxoak 8</span>"
+  "eu": "<span class=\"y\">2015</span><span class=\"p\"><b>Ikasgai afektiboak</b> [I/B espedientea], Durangoko Arte eta Historia Museoa· otsailak 5 - martxoak 8</span>"
  },
  "2015Arteciñana · Leciñana de Mena, Burgos · 14 - 28 agosto": {
   "en": "<span class=\"y\">2015</span><span class=\"p\"><b>Arteciñana</b> · Leciñana de Mena, Burgos · 14 - 28 August</span>",
@@ -981,7 +981,7 @@ window.ZUGASTI_I18N = {
  "2018Medina T//edina : piedra, fuego, cuna · Medina de Pomar, Burgos · 6 julio - 19 agosto": {
   "en": "<span class=\"y\">2018</span><span class=\"p\"><b>Medina T//edina : piedra, fuego, cuna</b> · Medina de Pomar, Burgos · 6 July - 19 August</span>",
   "fr": "<span class=\"y\">2018</span><span class=\"p\"><b>Medina T//edina : piedra, fuego, cuna</b> · Medina de Pomar, Burgos · 6 juillet - 19 août</span>",
-  "eu": "<span class=\"y\">2018</span><span class=\"p\"><b>Medina T//edina : harria</b>, sua, sehaska · Medina de Pomar, Burgos · uztailak 6 - abuztuak 19</span>"
+  "eu": "<span class=\"y\">2018</span><span class=\"p\"><b>Medina T//edina : harria</b>, sua, sehaska· Medina de Pomar, Burgos · uztailak 6 - abuztuak 19</span>"
  },
  "2018Sculpteurs Basques à Saint-Jean-de-Luz, Villa Ducontenia-La Rotonde · 10 junio - 19 agosto": {
   "en": "<span class=\"y\">2018</span><span class=\"p\"><b>Sculpteurs Basques à Saint-Jean-de-Luz</b>, Villa Ducontenia-La Rotonde · 10 June - 19 August</span>",
@@ -1001,7 +1001,7 @@ window.ZUGASTI_I18N = {
  "2021-22Arte de los 90, Colección de las Juntas Generales de Bizkaia · Bilbao · 15 noviembre 2021 - 31 enero 2022": {
   "en": "<span class=\"y\">2021-22</span><span class=\"p\"><b>Arte de los 90</b>, Colección de las Juntas Generales de Bizkaia · Bilbao · 15 November 2021 - 31 January 2022</span>",
   "fr": "<span class=\"y\">2021-22</span><span class=\"p\"><b>Arte de los 90</b>, Colección de las Juntas Generales de Bizkaia · Bilbao · 15 novembre 2021 - 31 janvier 2022</span>",
-  "eu": "<span class=\"y\">2021-22</span><span class=\"p\"><b>90eko hamarkadako artea</b>, Bizkaiko Batzar Nagusien bilduma · Bilbo · 2021eko azaroak 15 - 2022ko urtarrilak 31</span>"
+  "eu": "<span class=\"y\">2021-22</span><span class=\"p\"><b>90eko hamarkadako artea</b>, Bizkaiko Batzar Nagusien bilduma · Bilbo· 2021eko azaroak 15 - 2022ko urtarrilak 31</span>"
  },
  "2022L'art du portrait en Pays Basque, Villa Ducontenia y La Rotonde · Saint-Jean-de-Luz · 3 julio - 21 agosto": {
   "en": "<span class=\"y\">2022</span><span class=\"p\"><b>L'art du portrait en Pays Basque</b>, Villa Ducontenia and La Rotonde · Saint-Jean-de-Luz · 3 July - 21 August</span>",
@@ -1181,7 +1181,7 @@ window.ZUGASTI_I18N = {
  "1974 - 2022 · 33 obras": {
   "en": "1974 - 2022 · 33 works",
   "fr": "1974 - 2022 · 33 œuvres",
-  "eu": "1974 · - 2022 · 33 obra"
+  "eu": "1974 - 2022 · 33 obra"
  },
  "1974Sin título": {
   "en": "<span class=\"y\">1974</span>Untitled",
@@ -1281,7 +1281,7 @@ window.ZUGASTI_I18N = {
  "1973 - 1993 · 24 obras": {
   "en": "1973 - 1993 · 24 works",
   "fr": "1973 - 1993 · 24 œuvres",
-  "eu": "1973 · - 1993 · 24 obra"
+  "eu": "1973 - 1993 · 24 obra"
  },
  "1973Sin título": {
   "en": "<span class=\"y\">1973</span>Untitled",
@@ -1311,7 +1311,7 @@ window.ZUGASTI_I18N = {
  "1991 - 2005 · 8 obras": {
   "en": "1991 - 2005 · 8 works",
   "fr": "1991 - 2005 · 8 œuvres",
-  "eu": "1991 · - 2005 · 8 obra"
+  "eu": "1991 - 2005 · 8 obra"
  },
  "2005Sin título": {
   "en": "<span class=\"y\">2005</span>Untitled",
@@ -1321,7 +1321,7 @@ window.ZUGASTI_I18N = {
  "2012 - 2023 · 60 obras": {
   "en": "2012 - 2023 · 60 works",
   "fr": "2012 - 2023 · 60 œuvres",
-  "eu": "2012 · - 2023 · 60 obra"
+  "eu": "2012 - 2023 · 60 obra"
  },
  "2012Sin título": {
   "en": "<span class=\"y\">2012</span>Untitled",
@@ -1376,7 +1376,7 @@ window.ZUGASTI_I18N = {
  "1984 - 2010 · 96 obras": {
   "en": "1984 - 2010 · 96 works",
   "fr": "1984 - 2010 · 96 œuvres",
-  "eu": "1984 · - 2010 · 96 obra"
+  "eu": "1984 - 2010 · 96 obra"
  },
  "Obra pública": {
   "en": "Public works",
@@ -1421,7 +1421,7 @@ window.ZUGASTI_I18N = {
  "2000De la serie El peso de la materia": {
   "en": "<span class=\"y\">2000</span>From the series El peso de la materia",
   "fr": "<span class=\"y\">2000</span>De la série El peso de la materia",
-  "eu": "<span class=\"y\">2000</span>Materiaren pisua seriekoa"
+  "eu": "<span class=\"y\">2000</span>Ez hankarik, ez bururik seriekoa"
  },
  "2000De la serie Ni pies ni cabeza": {
   "en": "<span class=\"y\">2000</span>From the series Ni pies ni cabeza",
