@@ -2249,6 +2249,6 @@ window.ZUGASTI_I18N = {
   "eu": "(Webgunea eraikitzen ari gara)"
  },
  "— escultor · pintor · videocreación": {
-  "eu": "— Eskultoré · Margolari · Bideosortzaile"
+  "eu": "— Eskultore · Margolari · Bideosortzaile"
  }
 };
