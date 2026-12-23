@@ -1,15 +1,14 @@
-/* ---------- Idiomas (ES por defecto · EN · FR · EU en preparación) ----------
+/* ---------- Idiomas (ES por defecto · EN · FR · EU) ----------
    Las traducciones están en assets/i18n.js. El idioma elegido se guarda en el
    navegador (localStorage) y se mantiene al pasar de una página a otra. */
 const I18N = window.ZUGASTI_I18N || {};
 const LANG_KEY = 'zugasti-lang';
-const EU_MSG = 'Euskerazko web orria garapen prozesuan dago. Eskerrik asko';
 let lang = 'es';
 try { lang = localStorage.getItem(LANG_KEY) || 'es'; } catch (e) { /* sin localStorage */ }
-if (!['es', 'en', 'fr'].includes(lang)) lang = 'es';
-// Un enlace con ?lang=en o ?lang=fr abre la web directamente en ese idioma
+if (!['es', 'en', 'fr', 'eu'].includes(lang)) lang = 'es';
+// Un enlace con ?lang=en, ?lang=fr o ?lang=eu abre la web directamente en ese idioma
 const qsLang = new URLSearchParams(location.search).get('lang');
-if (['es', 'en', 'fr'].includes(qsLang)) {
+if (['es', 'en', 'fr', 'eu'].includes(qsLang)) {
   lang = qsLang;
   try { localStorage.setItem(LANG_KEY, lang); } catch (e) { /* sin localStorage */ }
 }
@@ -42,7 +41,7 @@ const tr = (es) => (lang !== 'es' && I18N[es] && I18N[es][lang]) || es;
       const txt = norm(c.textContent);
       if (txt && !INLINE.has(c.localName) && inlineOnly(c)) {
         const v = pick(txt);
-        if (v) c.innerHTML = v;
+        if (v) c.innerHTML = v; else walk(c);
       } else {
         walk(c);
       }
@@ -77,29 +76,15 @@ const tr = (es) => (lang !== 'es' && I18N[es] && I18N[es][lang]) || es;
     b.title = name;
     if (code === lang) { b.classList.add('is-active'); b.setAttribute('aria-pressed', 'true'); }
     b.addEventListener('click', () => {
-      if (code === 'eu') { showNote(); return; }
       if (code === lang) return;
       try { localStorage.setItem(LANG_KEY, code); } catch (e) { /* sin localStorage */ }
       location.reload();
     });
     box.appendChild(b);
   });
-  const note = document.createElement('div');
-  note.className = 'lang-note';
-  note.lang = 'eu';
-  note.setAttribute('role', 'status');
-  note.textContent = EU_MSG;
-  let timer;
-  const showNote = () => {
-    note.classList.add('show');
-    clearTimeout(timer);
-    timer = setTimeout(() => note.classList.remove('show'), 5000);
-  };
-  note.addEventListener('click', () => note.classList.remove('show'));
   const actions = header.querySelector('.header-actions');
   const toggle = header.querySelector('.nav-toggle');
   if (actions && toggle) actions.insertBefore(box, toggle); else header.appendChild(box);
-  header.appendChild(note);
 })();
 
 const navToggle = document.getElementById('navToggle');
