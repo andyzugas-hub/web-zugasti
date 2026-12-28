@@ -298,6 +298,16 @@ window.ZUGASTI_I18N = {
   "fr": "Entretiens et vidéos",
   "eu": "Elkarrizketak eta bideoak"
  },
+ "Documental - Entrevista en el taller": {
+  "en": "Documentary - Interview in the studio",
+  "fr": "Documentaire - Entretien à l'atelier",
+  "eu": "Dokumentala - Elkarrizketa tailerrean"
+ },
+ "José Zugasti hace un breve recorrido biográfico por su obra.": {
+  "en": "José Zugasti gives a brief biographical overview of his work.",
+  "fr": "José Zugasti propose un bref parcours biographique de son œuvre.",
+  "eu": "José Zugastik bere obraren ibilbide biografiko laburra egiten du."
+ },
  "José Zugasti fue el autor del cartel de la 85ª Quincena Musical de San Sebastián, en 2024. Fue uno de sus últimos trabajos: su salud ya era muy frágil, y falleció el 14 de diciembre de ese mismo año.": {
   "en": "José Zugasti designed the poster for the 85th Quincena Musical of San Sebastián in 2024. It was one of his last works: his health was already very fragile, and he died on 14 December that same year.",
   "fr": "José Zugasti a réalisé l'affiche de la 85e Quincena Musical de Saint-Sébastien, en 2024. Ce fut l'une de ses dernières œuvres : sa santé était déjà très fragile, et il est décédé le 14 décembre de la même année.",
