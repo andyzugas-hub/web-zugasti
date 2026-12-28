@@ -303,6 +303,11 @@ window.ZUGASTI_I18N = {
   "fr": "Documentaire - Entretien à l'atelier",
   "eu": "Dokumentala - Elkarrizketa tailerrean"
  },
+ "Ver el vídeo en YouTube": {
+  "en": "Watch the video on YouTube",
+  "fr": "Voir la vidéo sur YouTube",
+  "eu": "Ikusi bideoa YouTuben"
+ },
  "José Zugasti hace un breve recorrido biográfico por su obra.": {
   "en": "José Zugasti gives a brief biographical overview of his work.",
   "fr": "José Zugasti propose un bref parcours biographique de son œuvre.",
