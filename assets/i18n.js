@@ -1096,7 +1096,7 @@ window.ZUGASTI_I18N = {
  "La Fundación José Zugasti Fundazioa nace con el propósito de preservar, proteger, investigar y difundir la obra y el legado del escultor y artista multidisciplinar José Zugasti, promoviendo el conocimiento de su aportación al arte contemporáneo.": {
   "en": "The Fundación José Zugasti Fundazioa was created to preserve, protect, research and disseminate the work and legacy of the sculptor and multidisciplinary artist José Zugasti, promoting knowledge of his contribution to contemporary art.",
   "fr": "La Fundación José Zugasti Fundazioa est née dans le but de préserver, protéger, étudier et diffuser l'œuvre et l'héritage du sculpteur et artiste pluridisciplinaire José Zugasti, en faisant connaître son apport à l'art contemporain.",
-  "eu": "José Zugasti Fundazioa José Zugasti eskultore eta diziplina anitzeko artistaren obra eta ondarea gorde, babestu, ikertu eta zabaltzeko helburuarekin sortu da, arte garaikideari egindako ekarpenaren ezagutza sustatuz."
+  "eu": "José Zugasti Fundazioa José Zugasti eskultore eta artistaren obra eta ondarea gorde, babestu, ikertu eta zabaltzeko helburuarekin sortu da, arte garaikideari egindako ekarpenaren ezagutza sustatuz."
  },
  "Entre sus fines se encuentran la organización de exposiciones, actividades culturales y educativas, la conservación de su patrimonio artístico, bibliográfico y documental, así como el impulso de la investigación, la creatividad y la colaboración con otras instituciones culturales. La Fundación desarrolla su actividad con vocación de servicio público, contribuyendo a acercar el arte y la cultura a la sociedad.": {
   "en": "Its aims include organising exhibitions and cultural and educational activities, conserving his artistic, bibliographic and documentary heritage, and fostering research, creativity and collaboration with other cultural institutions. The Foundation carries out its activity with a public-service vocation, helping to bring art and culture closer to society.",
@@ -1111,12 +1111,12 @@ window.ZUGASTI_I18N = {
  "José Zugasti · Artista multidisciplinar": {
   "en": "José Zugasti · Multidisciplinary artist",
   "fr": "José Zugasti · Artiste pluridisciplinaire",
-  "eu": "José Zugasti · Diziplina anitzeko artista"
+  "eu": "José Zugasti · Artista"
  },
  "Artista multidisciplinar": {
   "en": "Multidisciplinary artist",
   "fr": "Artiste pluridisciplinaire",
-  "eu": "Diziplina anitzeko artista"
+  "eu": "Artista"
  },
  "“Me preocupa especialmente la falta de sentido, yo no llegué al Arte para crear envases….": {
   "en": "“I am especially concerned with the lack of meaning; I did not come to Art to create containers….",
