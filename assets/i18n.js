@@ -71,12 +71,12 @@ window.ZUGASTI_I18N = {
  "En 1970 se traslada a Madrid, iniciando el aprendizaje del dibujo y la pintura en el estudio del pintor José Luis Azparren, preparándose para el examen de ingreso en la Escuela de Bellas Artes de San Fernando, que aprueba en su primera convocatoria. Allí obtiene la licenciatura de pintura en Bellas Artes, dedicándose a la pintura para, en un proceso plástico posterior, desembocar en la escultura.": {
   "en": "In 1970 he moved to Madrid, where he began learning drawing and painting in the studio of the painter José Luis Azparren while preparing for the entrance exam to the Escuela de Bellas Artes de San Fernando, which he passed at his first attempt. There he earned his degree in painting in Fine Arts, devoting himself to painting before, in a later artistic process, arriving at sculpture.",
   "fr": "En 1970, il s'installe à Madrid et commence à apprendre le dessin et la peinture dans l'atelier du peintre José Luis Azparren, tout en préparant le concours d'entrée à l'Escuela de Bellas Artes de San Fernando, qu'il réussit du premier coup. Il y obtient sa licence de peinture en Beaux-Arts et se consacre à la peinture avant d'aboutir, dans un processus plastique ultérieur, à la sculpture.",
-  "eu": "1970ean Madrilera joan zen, eta José Luis Azparren margolariaren estudioan marrazkia eta pintura ikasten hasi zen, San Fernandoko Arte Ederren Eskolan sartzeko azterketa prestatuz, lehen deialdian gainditu zuen. Han, Arte Ederretako pintura-lizentziatura lortu zuen, eta pinturari ekin zion, ondoren prozesu plastiko batean eskultura egiteko."
+  "eu": "1970ean Madrilera joan zen, eta José Luis Azparren margolariaren estudioan marrazkia eta pintura ikasten hasi zen, San Fernandoko Arte Ederren Eskolan sartzeko azterketa prestatuz, lehen deialdian gainditu zuen. Han, Arte Ederretako pintura-lizentziatura lortu zuen, eta margolanari ekin zion, ondoren prozesu plastiko batean eskultura egiteko."
  },
  "Nostálgico del País Vasco y abrumado por la gran ciudad, en 1980 fija su residencia en Lekeitio (Bizkaia). El Ayuntamiento le cede unos locales donde poder trabajar a cambio de impartir clases de pintura y dibujo. Comienza a verse en su obra ciertas influencias del Arte Pobre Americano, realizando un tipo de obras que tratan de integrar la figuración en la plástica matérica, a la búsqueda de un mayor impacto expresivo. Gana el premio de Noveles de Guipúzcoa en 1980.": {
   "en": "Homesick for the Basque Country and overwhelmed by the big city, in 1980 he settled in Lekeitio (Bizkaia). The town council gave him premises where he could work in exchange for teaching painting and drawing classes. Certain influences of American Arte Povera began to appear in his work, as he produced pieces that sought to integrate figuration into textured, material-based painting in search of greater expressive impact. He won the Gipuzkoa Young Artists award in 1980.",
   "fr": "Nostalgique du Pays basque et accablé par la grande ville, il s'établit en 1980 à Lekeitio (Bizkaia). La mairie lui cède des locaux pour travailler en échange de cours de peinture et de dessin. Certaines influences de l'Arte Povera américain commencent à apparaître dans son œuvre : il réalise des pièces qui cherchent à intégrer la figuration dans une peinture matiériste, en quête d'un plus grand impact expressif. Il remporte le prix des Jeunes Artistes de Gipuzkoa en 1980.",
-  "eu": "Euskal Herriaren nostalgikoa eta hiri handiak jota, 1980an Lekeition (Bizkaia) finkatu zuen bizilekua. Udalak lokal batzuk utzi zizkion, pintura eta marrazketa eskolak ematearen truke lan egin ahal izateko. Bere obran Amerikako Arte Pobrearen zenbait eragin ikusten hasi zen, eta figurazioa plastika materikoan integratzen saiatzen den lan mota bat egin zuen, adierazpen-inpaktu handiagoa bilatuz. 1980an Gipuzkoako Gizon Berrien Saria irabazi zuen."
+  "eu": "Madrileko etapa itxita eta Euskal Herriaren nostalgia zela eta, 1980an Lekeition (Bizkaia) finkatu zuen bizilekua. Udalak lokal batzuk utzi zizkion, pintura eta marrazketa eskolak ematearen truke lan egin ahal izateko. Bere obran Amerikako Arte Pobrearen zenbait eragin ikusten hasi zen, eta figurazioa plastika materikoan integratzen saiatzen den lan mota bat egin zuen, adierazpen-inpaktu handiagoa bilatuz. 1980an Gipuzkoako Gizon Berrien Saria irabazi zuen."
  },
  "En 1982 se instala definitivamente en San Sebastián, donde vive hasta su fallecimiento y donde nacen sus tres hijos. Participa en los tres certámenes de Arteder, Ferias de Arte Contemporáneo de Bilbao, y trabaja en su estudio de San Sebastián compaginando su trabajo individual con las clases de plástica.": {
   "en": "In 1982 he settled permanently in San Sebastián, where he lived until his death and where his three children were born. He took part in the three editions of Arteder, the Bilbao Contemporary Art Fairs, and worked in his San Sebastián studio, combining his own work with teaching art classes.",
@@ -1096,7 +1096,7 @@ window.ZUGASTI_I18N = {
  "La Fundación José Zugasti Fundazioa nace con el propósito de preservar, proteger, investigar y difundir la obra y el legado del escultor y artista multidisciplinar José Zugasti, promoviendo el conocimiento de su aportación al arte contemporáneo.": {
   "en": "The Fundación José Zugasti Fundazioa was created to preserve, protect, research and disseminate the work and legacy of the sculptor and multidisciplinary artist José Zugasti, promoting knowledge of his contribution to contemporary art.",
   "fr": "La Fundación José Zugasti Fundazioa est née dans le but de préserver, protéger, étudier et diffuser l'œuvre et l'héritage du sculpteur et artiste pluridisciplinaire José Zugasti, en faisant connaître son apport à l'art contemporain.",
-  "eu": "José Zugasti Fundazioa José Zugasti eskultore eta diziplina anitzeko artistaren obra eta ondarea gorde, babestu, ikertu eta zabaltzeko helburuarekin sortu da, arte garaikideari egindako ekarpenaren ezagutza sustatuz."
+  "eu": "José Zugasti Fundazioa José Zugasti eskultore eta artistaren obra eta ondarea gorde, babestu, ikertu eta zabaltzeko helburuarekin sortu da, arte garaikideari egindako ekarpenaren ezagutza sustatuz."
  },
  "Entre sus fines se encuentran la organización de exposiciones, actividades culturales y educativas, la conservación de su patrimonio artístico, bibliográfico y documental, así como el impulso de la investigación, la creatividad y la colaboración con otras instituciones culturales. La Fundación desarrolla su actividad con vocación de servicio público, contribuyendo a acercar el arte y la cultura a la sociedad.": {
   "en": "Its aims include organising exhibitions and cultural and educational activities, conserving his artistic, bibliographic and documentary heritage, and fostering research, creativity and collaboration with other cultural institutions. The Foundation carries out its activity with a public-service vocation, helping to bring art and culture closer to society.",
@@ -1111,17 +1111,17 @@ window.ZUGASTI_I18N = {
  "José Zugasti · Artista multidisciplinar": {
   "en": "José Zugasti · Multidisciplinary artist",
   "fr": "José Zugasti · Artiste pluridisciplinaire",
-  "eu": "José Zugasti · Diziplina anitzeko artista"
+  "eu": "José Zugasti · Artista"
  },
  "Artista multidisciplinar": {
   "en": "Multidisciplinary artist",
   "fr": "Artiste pluridisciplinaire",
-  "eu": "Diziplina anitzeko artista"
+  "eu": "Artista"
  },
  "“Me preocupa especialmente la falta de sentido, yo no llegué al Arte para crear envases….": {
   "en": "“I am especially concerned with the lack of meaning; I did not come to Art to create containers….",
   "fr": "« Ce qui me préoccupe particulièrement, c'est le manque de sens ; je ne suis pas venu à l'Art pour créer des emballages….",
-  "eu": "“Zentzu faltak kezkatzen nau bereziki, ni ez nintzen Artera ontziak sortzeko iritsi…."
+  "eu": "“Zentzu faltak kezkatzen nau bereziki, ni ez nintzen artera ontziak sortzeko iritsi…."
  },
  "….Deseo hacer Arte para encontraros, llegar a ser Cultura para vivir en ese abrazo….”": {
   "en": "….I want to make Art in order to find you, to become Culture so as to live in that embrace….”",
