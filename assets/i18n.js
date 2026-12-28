@@ -1121,7 +1121,7 @@ window.ZUGASTI_I18N = {
  "“Me preocupa especialmente la falta de sentido, yo no llegué al Arte para crear envases….": {
   "en": "“I am especially concerned with the lack of meaning; I did not come to Art to create containers….",
   "fr": "« Ce qui me préoccupe particulièrement, c'est le manque de sens ; je ne suis pas venu à l'Art pour créer des emballages….",
-  "eu": "“Zentzu faltak kezkatzen nau bereziki, ni ez nintzen Artera ontziak sortzeko iritsi…."
+  "eu": "“Zentzu faltak kezkatzen nau bereziki, ni ez nintzen artera ontziak sortzeko iritsi…."
  },
  "….Deseo hacer Arte para encontraros, llegar a ser Cultura para vivir en ese abrazo….”": {
   "en": "….I want to make Art in order to find you, to become Culture so as to live in that embrace….”",
