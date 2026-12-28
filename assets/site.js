@@ -1,4 +1,4 @@
-/* ---------- Idiomas (ES por defecto · EN · FR · EU) ----------
+/* ---------- Idiomas (ES por defecto · EU · EN · FR) ----------
    Las traducciones están en assets/i18n.js. El idioma elegido se guarda en el
    navegador (localStorage) y se mantiene al pasar de una página a otra. */
 const I18N = window.ZUGASTI_I18N || {};
@@ -68,7 +68,7 @@ const tr = (es) => (lang !== 'es' && I18N[es] && I18N[es][lang]) || es;
   box.className = 'lang-switch';
   box.setAttribute('role', 'group');
   box.setAttribute('aria-label', tr('Idioma'));
-  [['es', 'ES', 'Español'], ['en', 'EN', 'English'], ['fr', 'FR', 'Français'], ['eu', 'EU', 'Euskara']].forEach(([code, label, name]) => {
+  [['es', 'ES', 'Español'], ['eu', 'EU', 'Euskara'], ['en', 'EN', 'English'], ['fr', 'FR', 'Français']].forEach(([code, label, name]) => {
     const b = document.createElement('button');
     b.type = 'button';
     b.textContent = label;
